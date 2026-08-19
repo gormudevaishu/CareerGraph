@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerGraph</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CareerGraph</h1>
+        <p>Find jobs that match your skills using Graph Database technology.</p>
+    </header>
+
+    <main>
+        <section class="stats">
+
+    <div class="stat-card">
+        <h3>Your Skills</h3>
+        <p id="skillCount">7</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Jobs Found</h3>
+        <p id="jobCount">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Best Match</h3>
+        <p id="bestMatch">0%</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Skills to Learn</h3>
+        <p id="skillGap">0</p>
+    </div>
+
+</section>
+
+        <section class="profile">
+            <h2>👩‍💻 Vaishnavi's Skills</h2>
+
+            <div class="skills">
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>SQL</span>
+                <span>Git</span>
+            </div>
+
+            <button id="findJobs">
+                🔍 Find My Jobs
+            </button>
+        </section>
+<section class="recommendations">
+
+    <h2>Recommended Jobs</h2>
+
+    <input
+        type="text"
+        id="searchJobs"
+        placeholder="🔎 Search jobs or companies..."
+    >
+
+    <div id="results">
+        <p>Click "Find My Jobs" to see your recommendations.</p>
+    </div>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>CareerGraph • Powered by Neo4j & Node.js</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
